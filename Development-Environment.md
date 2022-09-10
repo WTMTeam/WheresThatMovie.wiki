@@ -18,4 +18,8 @@
 11. Open the *Simulator* app to open an iPhone emulator.  
 12. In *VS Code*, at the bottom, select the iPhone as the device, open the *main.dart* file and press *run without debugging*.  
 
+## Trouble Shooting
+If the flutter doctor is giving errors:
+* Make sure the path in the *.bash_profile* file is the path to the SDK.
+* Follow the instructions given in the errors, you might have to download *cocoapods*.
 
