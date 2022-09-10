@@ -6,7 +6,7 @@
 
 ## MacOS
 1. Make sure *Xcode* is downloaded and up to date.
-2. Make sure *Android Studio* and the *android studio command line tools* are installed if you are interested in Android development.
+2. Make sure *Android Studio* and that the *android studio command line tools* are installed if you are interested in Android development.
 3. Download the correct Flutter SDK for your Mac. Can be found here: [Flutter SDK MacOS](https://docs.flutter.dev/get-started/install/macos).
 4. Un-zip the *flutter* zip file, and move it to *Applications*.
 5. Add `export PATH="$PATH:/Applications/flutter/bin"` to your *.bash_profile* file in your home directory.
