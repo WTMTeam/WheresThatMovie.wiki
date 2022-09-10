@@ -11,8 +11,7 @@
 4. Un-zip the *flutter* zip file, and move it to *Applications*.
 5. Add `export PATH="$PATH:/Applications/flutter/bin"` to your *.bash_profile* file in your home directory.
 6. Run `source ~/.bash_profile` in the terminal to refresh the the version of the *.bash_profile* file the system is reading.
-7. Run `flutter doctor` in the terminal to see if there are any errors. Should look like this when done:
-<img width="883" alt="FlutterDoctorPic" src="https://user-images.githubusercontent.com/60146956/189495616-1563b783-d430-4ac2-bdde-ad03847a21cc.png">
+7. Run `flutter doctor` in the terminal to see if there are any errors. Should look like this when done: <img width="883" alt="FlutterDoctorPic" src="https://user-images.githubusercontent.com/60146956/189495616-1563b783-d430-4ac2-bdde-ad03847a21cc.png">  
 8. Download the *flutter* extension in *VS Code* (this should download the *Dart* extension automatically).  
 9. Clone the project or create a new one.  
 10. When prompted, click *locate the flutter SDK*, select the *bin* folder inside *Applications/flutter*.  
