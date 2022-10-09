@@ -1,1 +1,1 @@
-mylist
+The My List Page is accessed by clicking the button for it in the drawer menu on the * [Logged In Page](logged-in-page)
