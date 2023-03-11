@@ -22,3 +22,7 @@ TODO: Confirm and finish this section:
 8. Go to the General tab and make sure the information in Identity match the information in Signing & Capabilities
 9. Select your device from the "Search bar" at the top of the window and click the play button.
 10. The app will build and download to your phone using runner, you can use the app until you kill it or unplug the phone.
+
+### Download the app to an iPhone
+1. Connect an iPhone to the MacBook an trust the computer.
+2. If Developer Mode is not activated on the phone, follow the steps in the 
