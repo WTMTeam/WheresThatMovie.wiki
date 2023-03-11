@@ -23,6 +23,17 @@ TODO: Confirm and finish this section:
 9. Select your device from the "Search bar" at the top of the window and click the play button.
 10. The app will build and download to your phone using runner, you can use the app until you kill it or unplug the phone.
 
-### Download the app to an iPhone
+### Native Testing (App downloaded on phone)
 1. Connect an iPhone to the MacBook an trust the computer.
-2. If Developer Mode is not activated on the phone, follow the steps in the * [Testing Using Runner](#testing-using-runner) section.
+2. If Developer Mode is not activated on the phone, follow the steps in the [Testing Using Runner](#testing-using-runner) section.
+3. Open the iOS folder of your project in Xcode.
+4. From the Menu Bar, choose Product > Archive. Or if you already have a Build archived choose Window > Organizer.
+5. Select Distribute App
+6. Choose Development as the method of distribution
+7. Choose your device in App Thinning if you want to reduce the app size
+8. Select your certificate and for Runner.App select your provisioning profile
+9. Click Export and give it a name
+10. Go to Window > Devices & Simulators and select your device
+11. Under Installed Apps, click the + icon, then select the .ipa file from the exported Archive
+12. After the app is downloaded, open it to make sure it works. 
+13. You're all done, you can now unplug the phone and test the app whenever you want to.
