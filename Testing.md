@@ -25,4 +25,4 @@ TODO: Confirm and finish this section:
 
 ### Download the app to an iPhone
 1. Connect an iPhone to the MacBook an trust the computer.
-2. If Developer Mode is not activated on the phone, follow the steps in the * [Testing Using Runner](testing-using-runner) section.
+2. If Developer Mode is not activated on the phone, follow the steps in the * [Testing Using Runner](#testing-using-runner) section.
