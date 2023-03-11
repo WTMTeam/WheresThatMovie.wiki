@@ -33,7 +33,7 @@ TODO: Confirm and finish this section:
 7. Choose your device in App Thinning if you want to reduce the app size
 8. Select your certificate and for Runner.App select your provisioning profile
 9. Click Export and give it a name
-10. Go to Window > Devices & Simulators and select your device
+10. Go to *Window > Devices & Simulators* and select your device
 11. Under Installed Apps, click the + icon, then select the .ipa file from the exported Archive
 12. After the app is downloaded, open it to make sure it works. 
 13. You're all done, you can now unplug the phone and test the app whenever you want to.
