@@ -5,10 +5,9 @@
 ### Appstore Connect Prerequisites
 https://appstoreconnect.apple.com/
 1. Make sure you are an Apple Developer or part of an Apple University Team
-TODO: Confirm and finish this section:
-2. Get your device added to the approved devices for the team
-3. Create an app bundle?
-4. Create a provisioning profile?
+2. Get your device added to the approved devices for the team.
+3. Create an app bundle.
+4. Create a provisioning profile.
 5. Download the provisioning profile.
 
 ### Testing using Runner
