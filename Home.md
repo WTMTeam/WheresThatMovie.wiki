@@ -7,6 +7,4 @@ The app is currently in testing and will hopefully be released on the stores soo
 ## Table of Contents
 
 -   [Development Environment](development-environment)
--   [Landing Page](landing-page)
--   [Logged In Page](logged-in-page)
--   [My List Page](my-list-page)
+-   [Testing](testing)
