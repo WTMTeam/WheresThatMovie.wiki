@@ -31,28 +31,28 @@ The app is currently in testing and will hopefully be released on the stores soo
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870344-9a2c9d65-9244-4865-a85d-9a0a3e39c2db.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870430-7fdb5791-6751-49ff-9532-e99a6661d987.png"></td>
-        <td width="20%"><p>The Search screen is the first screen the user is presented with.</p>
+        <td width="20%" valign="top"><p>The Search screen is the first screen the user is presented with.</p>
         <p>Here they can search for movies and tv-shows, scroll through the results and click them to see more details. </p> 
         <p> They can navigate to the Trending screen by clicking that button, change themes and navigate to the My List screen by clicking the hamburger menu.</p></td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870551-551329ab-e2f3-416f-bf7d-440c2bf9d221.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870586-2941f0d3-1f34-4bca-8f59-a454b5f473dc.png"></td>
-        <td width="20%"><p>The Trending screen shows movies and tv-shows that are currently trending. </p>
+        <td width="20%" valign="top"><p>The Trending screen shows movies and tv-shows that are currently trending. </p>
         <p>The user can choose to scroll vertically or horizontally. </p>
         <p>They can click on a card to see more details about that movie or tv-show.</p></td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870706-acd295ef-edd0-4bea-bd0b-9a86ac5f95ea.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870729-c880c5bf-2893-47aa-82ba-bde510f06da8.png"></td>
-        <td width="20%"><p>The Detailed screen shows the user a brief description about the movie or tv-show they clicked. </p>
+        <td width="20%" valign="top"><p>The Detailed screen shows the user a brief description about the movie or tv-show they clicked. </p>
         <p>They can choose region and see where it is streaming, available for rent and purchase.</p>
         <p>They can add the movie or tv-show to their list.</p></td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870756-e6114b42-4e91-4b94-a0d1-4ae0e29b0f73.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870769-a5a94074-e040-43e1-97d1-ef33e313d4b8.png"></td>
-        <td width="20%"><p>The My List screen is where the user can see the movies and tv-shows they have added to their list.</p> 
+        <td width="20%" valign="top"><p>The My List screen is where the user can see the movies and tv-shows they have added to their list.</p> 
         <p>They can remove an item by clicking the trash can icon and they can click an item to go to the Detailed screen for that item.</p></td>
     </tr>
 </table>
