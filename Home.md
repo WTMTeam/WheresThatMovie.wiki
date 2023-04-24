@@ -47,7 +47,8 @@ The app is currently in testing and will hopefully be released on the stores soo
         <td><img src="https://user-images.githubusercontent.com/60146956/233870729-c880c5bf-2893-47aa-82ba-bde510f06da8.png"></td>
         <td width="20%" valign="top"><h2>Details Screen</h2> <p>The Details screen shows the user a brief description about the movie or tv-show they clicked. </p>
         <p>They can choose region and see where it is streaming, available for rent and purchase.</p>
-        <p>They can add the movie or tv-show to their list.</p></td>
+        <p>They can add the movie or tv-show to their list.</p> 
+        <p>The user can open the app of supported streaming providers by clicking the icon on the card</p> </td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870756-e6114b42-4e91-4b94-a0d1-4ae0e29b0f73.png"></td>
