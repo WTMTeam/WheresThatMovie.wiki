@@ -31,13 +31,15 @@ The app is currently in testing and will hopefully be released on the stores soo
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870344-9a2c9d65-9244-4865-a85d-9a0a3e39c2db.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870430-7fdb5791-6751-49ff-9532-e99a6661d987.png"></td>
-        <td width="20%">The Search screen is the first screen the user is presented with. Here they can search for movies and tv-shows, scroll through the results, click them to see more details and navigate to the trending screen.</td>
+        <td width="20%">The Search screen is the first screen the user is presented with. 
+        Here they can search for movies and tv-shows, scroll through the results, click them to see more details and navigate to the trending screen.</td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870551-551329ab-e2f3-416f-bf7d-440c2bf9d221.png"></td>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870586-2941f0d3-1f34-4bca-8f59-a454b5f473dc.png"></td>
         <td width="20%"><p>The Trending screen shows movies and tv-shows that are currently trending. 
-        The user can choose to scroll vertically or horizontally. They can click on a card to see more details about that movie or tv-show.</p></td>
+        The user can choose to scroll vertically or horizontally. 
+        They can click on a card to see more details about that movie or tv-show.</p></td>
     </tr>
     <tr>
         <td><img src="https://user-images.githubusercontent.com/60146956/233870706-acd295ef-edd0-4bea-bd0b-9a86ac5f95ea.png"></td>
