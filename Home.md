@@ -2,7 +2,7 @@
 
 Where's That Movie (WTM) is a mobile application where users can search for movies and see where they are available for streaming, renting and purchasing.
 
-The app is currently in testing and will hopefully be released on the stores soon.
+The app is currently in testing and will hopefully be released on the App Store soon.
 
 ## Table of Contents
 
