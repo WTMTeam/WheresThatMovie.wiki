@@ -1,4 +1,8 @@
-## Welcome to the Where's That Movie wiki!
+<img width="75" align="right" src="https://user-images.githubusercontent.com/60146956/234078028-af976e13-aee0-4292-9020-de9324c06fcf.png">  
+
+# Welcome to the Where's That Movie wiki!
+ 
+
 
 Where's That Movie (WTM) is a mobile application where users can search for movies and see where they are available for streaming, renting and purchasing.
 
