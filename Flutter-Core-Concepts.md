@@ -22,4 +22,19 @@ Stateful widgets hold state. For example they could be an input field or a check
 
 State is data that can be updated, manipulated, and used by the application.
 
+### Init State
+
+Init state gets called when the widget is inserted into the widget tree. This means that before we see anything update on the screen, the code within init state runs.
+
+```dart
+@override
+void initState() {
+    super.initState();
+}
+```
+
+### Dispose
+
+Dispose runs when the widget is removed from the widget tree.
+
 [ZTM GitHub repo](https://github.com/tadaspetra/complete-flutter-course)
