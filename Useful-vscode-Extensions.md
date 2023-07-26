@@ -1,0 +1,5 @@
+-   Dart Data Class Generator
+-   Copy Widget
+-   Firebase (if using firebase database)
+-   Firebase Explorer (if using firebase)
+-   Image Preview
