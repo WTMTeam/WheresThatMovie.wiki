@@ -37,4 +37,40 @@ void initState() {
 
 Dispose runs when the widget is removed from the widget tree.
 
+```dart
+@override
+void initState() {
+    super.dispose();
+}
+```
+
+## Build Context
+
+Build Context is a way for the widget to know where in the widget tree it is located.
+
+## Navigation
+
+The pages/screens are pushed and popped off a stack.
+
+```dart
+Navigator.of(context).push(
+    MaterialPageRoute(
+        builder: (context) => const FirstPage()
+    )
+);
+
+```
+
+or
+
+```dart
+Navigator.push(
+    context,
+    MaterialPageRoute(builder: (context) => const SecondPage()));
+```
+
+it does not really matter which way it is done.
+
+[Widget Index](https://docs.flutter.dev/reference/widgets)
+
 [ZTM GitHub repo](https://github.com/tadaspetra/complete-flutter-course)
