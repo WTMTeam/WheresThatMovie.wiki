@@ -71,6 +71,76 @@ Navigator.push(
 
 it does not really matter which way it is done.
 
+There is also pushNamed:
+
+```dart
+Navigator.pushNamed(context, "/second-page");
+
+```
+
+for this we need to add the routes in the main build function
+
+```dart
+routes: {
+        "/": (context) => const MyHomePage(
+              title: "Flutter Demo",
+            ),
+        "/first-page": (context) => const FirstPage(),
+        "/second-page": (context) => const SecondPage(),
+      },
+```
+
+## Passing Data Between Screens
+
+When passing data between screens we need to declare the variables and initialize them in the screen they are passed to. These are simple ways to pass data between screens, but it does not scale well to an application with a lot of routes or a lot of data being passed throughout the application.
+
+```dart
+class FirstPage extends StatelessWidget {
+  // Declare the variable "name"
+  final String? name;
+  // Initialize the variable "name"
+  const FirstPage({super.key, this.name});
+```
+
+There are then different ways to pass the data to the screen depending on the navigation we have chosen.
+
+```dart
+Navigator.of(context).push(MaterialPageRoute(
+    builder: (context) => const FirstPage(name: "Sam")));
+                },
+```
+
+When using the named routes, instead of initializing the variables we use the build context to get the data.
+
+```dart
+Widget build(BuildContext context) {
+    final name = ModalRoute.of(context)!.settings.arguments;
+```
+
+And send it like this
+
+```dart
+Navigator.pushNamed(context, "/second-page",
+                      arguments: "Sam2");
+```
+
+Sending data back is done by putting it in the pop() method.
+
+```dart
+Navigator.of(context).pop("This is data from the second screen");
+```
+
+We need to asynchronously await this data.
+
+```dart
+onPressed: () async {
+    final response = await Navigator.pushNamed(
+        context, "/second-page",
+        arguments: "Sam2");
+    print(response);
+},
+```
+
 [Widget Index](https://docs.flutter.dev/reference/widgets)
 
 [ZTM GitHub repo](https://github.com/tadaspetra/complete-flutter-course)
