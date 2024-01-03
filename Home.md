@@ -1,16 +1,24 @@
 <img width="75" align="right" src="https://user-images.githubusercontent.com/60146956/234078028-af976e13-aee0-4292-9020-de9324c06fcf.png">  
 
 # Welcome to the Where's That Movie wiki!
- 
 
+Where's That Movie (WTM) is a mobile application where users can search for movies and see where they are available for streaming, renting and purchasing. 
 
-Where's That Movie (WTM) is a mobile application where users can search for movies and see where they are available for streaming, renting and purchasing.
+<div align='center'>
 
-The app is currently in testing and will hopefully be released on the App Store soon.
+  <h3>Check it out on the App Store by scanning this QR code:</h3>
+  <br>
+  <img height="180" src="https://github.com/WTMTeam/WheresThatMovie/assets/60146956/adac56d8-9ea8-4139-855b-608df0c967cf" />
 
-Check it out on TestFlight here:  
-If prompted for a code to redeem, scan the QR code again.  
-![testflightPublicLinkQR](https://github.com/WTMTeam/WheresThatMovie/assets/60146956/b8a488ab-0e1f-4799-90fe-fb4089d2e90b)
+  <br>  
+  <br>
+
+  <h4>Interested in becoming a tester or just want early access to new features?  
+  If prompted for a code to redeem, scan the QR code again.</h4>
+
+  ![testflightPublicLinkQR](https://github.com/WTMTeam/WheresThatMovie/assets/60146956/b8a488ab-0e1f-4799-90fe-fb4089d2e90b)  
+
+</div>
 
 ## Table of Contents
 
