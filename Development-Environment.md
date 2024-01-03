@@ -1,7 +1,7 @@
 ## Setup the Development Environment
 ## Table of Contents
 * [MacOS](mac-os)
-* [Trouble Shooting](trouble-shooting)
+* [Troubleshooting](trouble-shooting)
 
 
 ## MacOS
